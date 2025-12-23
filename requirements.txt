@@ -1,0 +1,9 @@
+pyserial
+keyboard
+opencv-python
+numpy
+scipy
+uiautomation
+pyautogui
+pillow
+pytesseract
